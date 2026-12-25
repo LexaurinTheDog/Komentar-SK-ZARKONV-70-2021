@@ -174,7 +174,7 @@ Príklad: Občan potrebuje predložiť úradu v listinnej podobe elektronické r
 
 Ustanovenie § 5 upravuje zaručenú konverziu **z listinnej podoby do elektronickej podoby**, teda digitalizáciu papierového dokumentu s osvedčením zhody.
 
-**Odsek 1** je konštruovaný zhodne s § 4 ods. 1: doložka sa vyhotovuje prostredníctvom elektronického formulára z modulu elektronických formulárov podľa § 10 ods. 3 písm. e) zákona a jej obsah určuje príloha č. 3. Rozdiel je v tom, že doložka je tu samostatným elektronickým dokumentom.
+**Odsek 1** je konštruovaný zhodne s § 4 ods. 1: doložka sa vyhotovuje prostredníctvom elektronického formulára z modulu elektronických formulárov podľa § 10 ods. 3 písm. e) zákona a jej obsah určuje príloha č. 3. Druhá veta je formulovaná obdobne ako v § 4 ods. 1, s tým rozdielom, že doložka je tu výslovne označená ako samostatný elektronický dokument; ak sa vyhotovuje ako samostatný elektronický dokument a aj ako samostatná časť novovzniknutého elektronického dokumentu, vytvára sa spôsobom určeným žiadateľom.
 
 **Odsek 2** upravuje **autorizáciu**. Doložka spolu s novovzniknutým dokumentom sa autorizuje kvalifikovaným elektronickým podpisom vyhotoveným s použitím mandátneho certifikátu alebo kvalifikovanou elektronickou pečaťou osoby vykonávajúcej konverziu, vždy s pripojenou kvalifikovanou elektronickou časovou pečiatkou zahŕňajúcou objekt podpisu alebo pečate. Ide o rovnaké riešenie, ktoré § 3 ods. 3 písm. a) uvádza ako prípad rovnakej alebo vyššej úrovne záruk. Druhá veta vyžaduje zhodu údajov autorizujúcej osoby v certifikáte s údajmi o osvedčujúcej osobe v doložke; nesúlad by spochybnil, kto zhodu osvedčil.
 
